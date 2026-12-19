@@ -143,11 +143,18 @@ a:hover {
 
 .conference {
   font-family: var(--font-ui);
-  font-size: 0.95rem;
-  letter-spacing: 0.16em;
+  font-size: clamp(1.25rem, 2.1vw, 1.65rem);
+  font-weight: 700;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--brass);
-  margin: 0 0 0.95rem;
+  padding: 0.42rem 1.35rem;
+  border: 1px solid rgba(212, 176, 122, 0.5);
+  border-radius: 999px;
+  background: rgba(212, 176, 122, 0.12);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35), 0 0 24px rgba(212, 176, 122, 0.14);
+  margin: 0 0 1.2rem;
 }
 
 .brand-lockup {
