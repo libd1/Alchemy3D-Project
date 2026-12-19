@@ -11,8 +11,8 @@ window.SITE_CONFIG = {
   assetBaseUrl:
     "https://www.modelscope.cn/datasets/libd55/Alchemy3D-ProjectPage/resolve/master/",
   logo: "assets/logo_alchemy3d.png",
-  tagline: "Scalable 3D foundation model for versatile Assets Editing",
-  conference: "Arxiv Preprint 2026",
+  tagline: "Scaling Versatile 3D Assets Editing with a Million-Scale Dataset",
+  conference: "ICLR 2027",
 
   authors: [
     { name: "Badi Li", affiliationIds: [1, 2, 4] },
@@ -253,5 +253,5 @@ window.SITE_CONFIG = {
 }`,
 
   footerNote:
-    "Scalable 3D Foundation Model for Versatile Assets Editing",
+    "Scaling Versatile 3D Assets Editing with a Million-Scale Dataset",
 };
